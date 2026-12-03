@@ -1,0 +1,10 @@
+{
+  "name": "antigravity-gateway",
+  "version": "1.0.0",
+  "description": "Single-Tunnel Reverse Proxy Gateway for Antigravity Peer Services",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "id": "antigravity-gateway",
+  "name": "Antigravity 統一反向代理閘道",
+  "version": "1.0.0",
+  "entry_command": ["node", "server.js"],
+  "port": 8080,
+  "health_url": "http://127.0.0.1:8080/health",
+  "enable_tunnel": true,
+  "description": "單一 Cloudflare Tunnel 統一入口（/mc/ → Minecraft Dashboard :3000、/join → 註冊頁，支援 WebSocket）"
+}
